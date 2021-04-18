@@ -1,5 +1,3 @@
-# Frontend Usage Page.
-
 The UI of Dream Hacker is designed to be as simple and intuitive as possible. The home page has 3 main buttons and a small description of the project. These small navigation buttons are "Live Reading", "Choose Audio" and "History"
 
 ## Live Reading
