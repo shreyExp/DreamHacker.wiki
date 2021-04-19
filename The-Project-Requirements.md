@@ -7,4 +7,6 @@
 * Breadboard
 
 ## Software
+[See Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
+
 [See Documentation](https://shreyexp.github.io/DreamHacker/)
