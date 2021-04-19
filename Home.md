@@ -1,6 +1,6 @@
 Welcome to the Dream Hacker wiki!
 
-![Dream Hacker Logo](https://github.com/shreyExp/DreamHacker/blob/master/Images/LogoDreamHacker.jpeg)
+![Dream Hacker Logo](https://github.com/shreyExp/DreamHacker/blob/master/frontend/pictures/dreamHacker.png)
 
 ## Basic information about Dream Hacker to get started
 
