@@ -2,11 +2,10 @@
 
 [Project Requirements](https://github.com/shreyExp/DreamHacker/wiki/The-Project-Requirements)
 
-[Hardware Setup](https://github.com/shreyExp/DreamHacker/wiki/RaspberryPi-Hardware-Setup)
-
-[Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
-
-[Server Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
+[Setup](https://github.com/shreyExp/DreamHacker/wiki/setup)
+* [Hardware Setup](https://github.com/shreyExp/DreamHacker/wiki/RaspberryPi-Hardware-Setup)
+* [Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
+* [Server Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
 
 [Usage](https://github.com/shreyExp/DreamHacker/wiki/Usage)
 
