@@ -11,6 +11,7 @@ This setup takes data from pulse sensor and time of the day etc, to predict when
 ## Hardware
 * [Raspberry pi ](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 * [Pulse Sensor](https://pulsesensor.com/)
+* ADC MCP3008
 * Wires
 * Speakers
 * Breadboard
