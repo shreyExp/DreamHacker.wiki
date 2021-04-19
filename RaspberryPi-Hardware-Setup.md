@@ -1,1 +1,0 @@
-# Page for raspberry pi hardware setup
