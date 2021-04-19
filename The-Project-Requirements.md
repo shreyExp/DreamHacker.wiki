@@ -1,4 +1,3 @@
-## The Project Requirements
 ## Hardware
 * [Raspberry pi ](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 * [Pulse Sensor](https://pulsesensor.com/)
