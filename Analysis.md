@@ -11,4 +11,10 @@ __Figure:__ Graph Showing Systems response to simulated BPM with delay = 2 secon
 The below graph is plotted with `-w 0` parameter.
 ![Analysis Graph Two](https://github.com/shreyExp/DreamHacker/blob/master/images/analysis2.png)
 
-__Figure:__ Graph Showing Systems response to simulated BPM with delay = 0 second.
+__Figure:__ Graph Showing Systems response to simulated BPM with delay = 0 second. 
+
+In the above, apparently the difference in time between the events of BPM falling below the threshold and sleep variable being
+raised is one second, but in reality it is just 5 ms. Tis happens because the temporal resolution of time axis in the graph is one second.
+
+## The delay of 5ms
+The delay of 5 ms happens because, the program first goes in the `maybesleep` state and in the next firing of the timer goes to `sleep` state.
