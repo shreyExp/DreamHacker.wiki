@@ -5,7 +5,10 @@
 [Setup](https://github.com/shreyExp/DreamHacker/wiki/setup)
 * [Hardware Setup](https://github.com/shreyExp/DreamHacker/wiki/RaspberryPi-Hardware-Setup)
 * [Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
-* [Server Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
+* [Webserver](https://github.com/shreyExp/DreamHacker/wiki/webserver-Setup)
+    * [Nginx Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
+    * [Database setup](https://github.com/shreyExp/DreamHacker/wiki/db-Setup)
+    * [Source setup](https://github.com/shreyExp/DreamHacker/wiki/source-Setup)
 
 [Usage](https://github.com/shreyExp/DreamHacker/wiki/Usage)
 
