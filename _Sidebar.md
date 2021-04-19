@@ -6,7 +6,7 @@
 * [Hardware Setup](https://github.com/shreyExp/DreamHacker/wiki/RaspberryPi-Hardware-Setup)
 * [Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
 * [Webserver](https://github.com/shreyExp/DreamHacker/wiki/Webserver)
-    * [Nginx Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
+    * [Nginx Setup](https://github.com/shreyExp/DreamHacker/wiki/Nginx-Setup)
     * [Database setup](https://github.com/shreyExp/DreamHacker/wiki/db-Setup)
     * [Source setup](https://github.com/shreyExp/DreamHacker/wiki/source-Setup)
 
