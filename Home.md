@@ -14,6 +14,7 @@ This setup takes data from pulse sensor and time of the day etc, to predict when
 * Wires
 * Speakers
 * Breadboard
+* ADC
 
 ## Software
 [See Documentation](https://shreyexp.github.io/DreamHacker/)
