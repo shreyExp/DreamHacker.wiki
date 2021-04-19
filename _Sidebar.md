@@ -13,6 +13,6 @@
 ------------------------------------------------------------------------------------------------------
 [Working](https://github.com/shreyExp/DreamHacker/wiki/Working)
 
-[Analysis]
+[Analysis](https://github.com/shreyExp/DreamHacker/wiki/Analysis)
 
 [Contribution]
