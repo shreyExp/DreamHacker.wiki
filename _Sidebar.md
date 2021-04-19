@@ -8,7 +8,7 @@
 
 [Server Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
 
-[Usage]
+[Usage](https://github.com/shreyExp/DreamHacker/wiki/Usage)
 
 [Analysis]
 
