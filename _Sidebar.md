@@ -11,15 +11,12 @@
 * [Usage](https://github.com/shreyExp/DreamHacker/wiki/Usage)
 
 ------------------------------------------------------------------------------------------------------
-[Working](https://github.com/shreyExp/DreamHacker/wiki/Working)
-<br />
-[Analysis](https://github.com/shreyExp/DreamHacker/wiki/Analysis)
-<br />
-[Contribution](https://github.com/shreyExp/DreamHacker/wiki/Contribution)
+* [Working](https://github.com/shreyExp/DreamHacker/wiki/Working)
+* [Analysis](https://github.com/shreyExp/DreamHacker/wiki/Analysis)
+* [Contribution](https://github.com/shreyExp/DreamHacker/wiki/Contribution)
 
 
 ## Quick Access
 
-[Documentation](https://docs.dreamhacker.co.uk/)
-<br />
-[Website](https://www.dreamhacker.co.uk/)
+* [Documentation](https://docs.dreamhacker.co.uk/)
+* [Website](https://www.dreamhacker.co.uk/)
