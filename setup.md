@@ -1,0 +1,3 @@
+- [Hardware Setup](https://github.com/shreyExp/DreamHacker/wiki/RaspberryPi-Hardware-Setup)
+- [Software Setup](https://github.com/shreyExp/DreamHacker/wiki/Software-Setup)
+- [Server Setup](https://github.com/shreyExp/DreamHacker/wiki/Server-Setup)
