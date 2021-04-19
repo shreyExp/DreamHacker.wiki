@@ -1,1 +1,2 @@
-# Analysis
+The easiest way to test the system is to run it in the simulation mode. This can be done by passing the `-s 1` argument to `drmhk` program.
+The simulation generates a synthetic bpm triangular waveform. It can be seen that whenever the bpm goes below the threshold,and after waiting for a certain time to make sure that the subject has slept, the sleep parameter is set to `True`, which starts the audio.
