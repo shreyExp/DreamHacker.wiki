@@ -1,6 +1,5 @@
 ###  Dream Hacker Wiki
-This wiki and the README document contains a lot of information, please take your time and read these instructions carefully.
-If you run into any trouble, you may start by understanding how Dreamhacker works.
+Please take your time and read these instructions carefully.
 
 We provide detailed changes for each release.
 
